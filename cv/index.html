@@ -1,692 +1,201 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Curriculum Vitae - Julio César Saráuz</title>
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <!-- Librerías para generación de PDF -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-
-  <!-- CSS Inlined (Modificado para menos margen lateral) -->
- <link rel="stylesheet" href="./../cv/styles.css">
-
+  <title>Julio César Saráuz Rivadeneira | Senior Backend &amp; Cloud Engineer</title>
+  <meta name="description" content="Senior Backend &amp; Cloud Engineer. APIs, automation and AI systems. Remote B2B contractor, UTC-5, ES/EN." />
+  <link rel="stylesheet" href="./../cv/styles.css" />
+  <script src="./../cv/script.js"></script>
 </head>
 
 <body>
+  <nav class="toolbar" aria-label="CV options">
+    <button type="button" id="btnLang" class="btn">Español</button>
+    <button type="button" id="btnTheme" class="btn">Dark</button>
+    <a id="btnPDF" class="btn primary" href="./../cv/Julio_Sarauz_CV_EN.pdf" download>Download ATS PDF</a>
+  </nav>
 
-  <div class="pdf-button-container">
-    <button id="btnPDF" onclick="downloadPDF()">
-      <i class="fas fa-file-pdf"></i> Descargar CV en PDF
-    </button>
-  </div>
+  <main class="cv" lang="en">
+    <header>
+      <h1>Julio César Saráuz Rivadeneira</h1>
+      <p class="headline">Senior Backend &amp; Cloud Engineer | APIs, Automation &amp; AI Systems</p>
+      <p class="sub">Remote Contractor (UTC-5) · Available for B2B contracts · ES/EN</p>
+      <p class="contact">Quito, Ecuador (UTC-5) · <a href="mailto:juliosarauz1i@gmail.com">juliosarauz1i@gmail.com</a> · <a href="tel:+593961824593">+593 961824593</a> · <a href="https://www.linkedin.com/in/JulioSarauz">linkedin.com/in/JulioSarauz</a> · <a href="https://github.com/JulioSarauz">github.com/JulioSarauz</a></p>
+    </header>
+    <section>
+      <h2>Summary</h2>
+      <p>Software Engineer with an M.Sc. in Software Engineering and 4+ years building enterprise backend systems, transactional APIs, cloud infrastructure and applied AI/RAG automation across automotive, fintech and clinical research. Ships production systems for Ecuadorian and Spanish organizations with Python, Node.js/NestJS, PostgreSQL/Oracle, Docker and Azure/AWS.</p>
+    </section>
+    <section>
+      <h2>Core Skills</h2>
+      <p class="skill"><strong>Backend &amp; APIs:</strong> Python (FastAPI, Flask), Node.js (NestJS, Express), C# (.NET), REST/SOAP APIs, Microservices, RabbitMQ, OAuth2/Keycloak</p>
+      <p class="skill"><strong>AI &amp; Automation:</strong> RAG pipelines, ChromaDB, Ollama (local LLMs), OpenAI, Gemini and Claude APIs, RPA (UiPath)</p>
+      <p class="skill"><strong>Databases:</strong> PostgreSQL, Oracle (PL/SQL), SQL Server, MySQL, MongoDB, DynamoDB</p>
+      <p class="skill"><strong>Cloud &amp; DevOps:</strong> Microsoft Azure, AWS (Lambda, Secrets Manager), Docker/Podman, Nginx, CI/CD (GitHub Actions, TeamCity, Azure DevOps), Grafana, Prometheus, Loki, Git</p>
+      <p class="skill"><strong>Frontend &amp; Mobile:</strong> TypeScript, Angular (v17/v19), React, Flutter, Ionic</p>
+    </section>
+    <section>
+      <h2>Experience</h2>
+      <article>
+        <div class="row"><h3>Software Engineer / Systems Developer</h3> <span class="date">Jan 2026 – Present</span></div>
+        <p class="org">Toyota del Ecuador (TDE) · Quito, Ecuador</p>
+        <ul>
+          <li>Built ToyotAI, the internal AI assistant, with Python/Flask, React and ChromaDB RAG, unifying OpenAI, Gemini, Claude and local models behind one access point; reached 13 of 17 departments within two months of launch.</li>
+          <li>Deployed a document-sensitivity classifier on FastAPI, Ollama and Podman; raised local LLM generation from 1.5 to about 23 tokens/s on CPU-only hardware through inference tuning.</li>
+          <li>Shipped Python APIs that connect Oracle data with Toyota LATAM platforms for daily vehicle/product synchronization and connected-car subscriptions, secured with OAuth2/Keycloak.</li>
+          <li>Reduced a warranty export on AWS Lambda from as long as 112 s to under 5 s for 7,200+ records by replacing serial queries with parallel DynamoDB scans and batch reads.</li>
+          <li>Delivered core modules for TEMS (parts, sales and after-sales) and BackOffice in Flask, React and Oracle, including JD Edwards integrations, role-based employee lifecycle and a training portal for about 300 users across 23 dealerships.</li>
+          <li>Migrated 15+ CI/CD pipelines to a new TeamCity platform and centralized metrics and logs from development, staging and production in Grafana, Prometheus and Loki.</li>
+          <li>Led technical delivery of the Tracking platform modernization from legacy iOS/Angular 12/Node.js toward Flutter, React and Python/Flask, coordinating an external mobile vendor through App Store release v1.0.1.</li>
+          <li>Designed an API gateway and Oracle view proxy with NestJS, Eureka and RabbitMQ to decouple legacy data services.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="row"><h3>Independent Backend &amp; Infrastructure Engineer (B2B Contractor)</h3> <span class="date">Dec 2025 – Present</span></div>
+        <p class="org">QUALIGRAFO, S.L. (Instituto Mimesis) · Valladolid, Spain (Remote)</p>
+        <ul>
+          <li>Engineered backend services, OpenAPI contracts and deployment infrastructure for the Mimesis clinical and qualitative research platform using NestJS, Angular and PostgreSQL.</li>
+          <li>Deployed frontend and backend environments to Azure App Service with Docker and Azure Database for PostgreSQL Flexible Server.</li>
+          <li>Configured SSH workflows, Slurm batch jobs and data transfer pipelines for HPC integration on the SCAYLE Caléndula supercomputer.</li>
+          <li>Coordinated releases asynchronously (UTC-5/CET) with research and frontend teams in Europe.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="row"><h3>Software Development Analyst &amp; Acting Development Lead</h3> <span class="date">2022 – Dec 2025</span></div>
+        <p class="org">Cooperativa de Ahorro y Crédito 29 de Octubre Ltda. · Quito, Ecuador</p>
+        <ul>
+          <li>Designed and migrated the institutional service bus from a monolith to a modular, auto-scaling Azure architecture, improving availability and optimizing cloud costs.</li>
+          <li>Led migration of the transactional web and mobile banking channels in compliance with Ecuador&#x27;s Data Protection Law.</li>
+          <li>Integrated SOAP/REST payment networks, including the Facilito correspondent network, and the Deuna payment gateway in C# (.NET) with RSA signing and OAuth.</li>
+          <li>Directed the development team as Acting Lead (2023), introducing CI/CD, delivery metrics and cost-benefit evaluations.</li>
+        </ul>
+      </article>
+    </section>
+    <section>
+      <h2>Selected Project</h2>
+      <article>
+        <div class="row"><h3>QR Creador (Google Play)</h3> <span class="date">Oct 2025</span></div>
+        <p>Published an Android 15-compatible QR generator and scanner built with Ionic and Angular, monetized with AdMob.</p>
+      </article>
+    </section>
+    <section>
+      <h2>Education</h2>
+      <div class="row"><p><strong>Master&#x27;s Degree in Software Engineering and Computer Systems</strong>, Universidad Internacional de La Rioja (UNIR)</p> <span class="date">2025</span></div>
+      <div class="row"><p><strong>B.S. in Computer Science Engineering</strong>, Universidad Politécnica Salesiana</p> <span class="date">2022</span></div>
+    </section>
+    <section>
+      <h2>Certifications</h2>
+      <p>DevOps en Acción (120h), EELA Institute &amp; Universidad de los Hemisferios · Information Security (80h), Microsoft · Microsoft Azure AI (Achievement 32h / Basics 8h) · ISO 9001:2015 Internal Auditor</p>
+    </section>
+    <section>
+      <h2>Languages</h2>
+      <p>Spanish (Native) · English (Intermediate, professional technical reading and writing)</p>
+    </section>
+    <aside class="cta">
+      <h2>Work With Me</h2>
+      <p>Available for B2B remote contracts, monthly retainers and technical partnerships.</p>
+      <ul>
+        <li>Backend Architecture</li>
+        <li>API Integrations</li>
+        <li>Cloud / DevOps</li>
+        <li>AI / RAG Automation</li>
+      </ul>
+      <p class="note">UTC-5: full overlap with US EST/CST, morning overlap with Spain/EU. International service export invoicing available (0% VAT where applicable).</p>
+      <p class="actions"><a class="btn primary" href="mailto:juliosarauz1i@gmail.com">Email me</a> <a class="btn" href="https://www.linkedin.com/in/JulioSarauz">Connect on LinkedIn</a></p>
+    </aside>
+  </main>
 
-  <div class="cv-container" id="cv">
-    <div class="a4-page">
-      <header class="header-main">
-        <div class="header-info-box">
-          <h1>
-            <span style="color: white;">Julio César</span>
-            <span style="color: #3498db;">Saráuz Rivadeneira</span>
-          </h1>
-          <p>Ingeniero en Ciencias de la Computación <br> y Máster en Ingeniería de Software y Sistemas Informáticos</p>
-          <div class="contact-info">
-            <div><i class="fas fa-phone"></i> +593 961824593</div>
-            <div>
-              <i class="fab fa-linkedin"></i>
-              <a href="https://www.linkedin.com/in/JulioSarauz" target="_blank">https://www.linkedin.com/in/JulioSarauz</a>
-            </div>
-          </div>
-        </div>
-        <div class="header-photo-container">
-          <img src="./../cv/fotojc.jpg" alt="Foto de perfil"
-            onerror="this.src='https://placehold.co/150x150/2c3e50/ffffff?text=JC+Sarauz'" />
-        </div>
-      </header>
-
-      <div class="cv-main-content">
-        <div class="content-grid" id="first-row" style="min-height: 500px; margin-bottom: 120px;">
-          <div class="left-column">
-            <div style="font-size: 0.9em; line-height: 1.8;">
-              <h2 style="color: var(--color-acento-claro); text-align: justify;">
-                Datos Personales
-              </h2>
-              <div style="padding-left: 35px;">
-                <p style="margin-bottom: 8px;">
-                  <i class="fas fa-calendar-alt" style="margin-right: 8px;"></i>Quito, 28 de abril de 1998
-                </p>
-                <p style="margin-bottom: 8px;">
-                  <i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i>Conocoto, Pichincha, Ecuador
-                </p>
-                <p style="margin-bottom: 8px;">
-                  <i class="fas fa-envelope" style="margin-right: 8px;"></i>
-                  <a href="mailto:juliosarauz1i@gmail.com">juliosarauz1i@gmail.com</a>
-                </p>
-                <p style="margin-bottom: 8px;">
-                  <i class="fas fa-flag" style="margin-right: 8px;"></i>
-                  Ecuatoriano
-                </p>
-                <p style="margin-bottom: 8px;">
-                  <i class="fab fa-github" style="margin-right: 8px;"></i>
-                  <a href="https://github.com/JulioSarauz" target="_blank">github.com/JulioSarauz</a>
-                </p>
-              </div>
-            </div>
-
-            <div style="font-size: 0.9em;">
-              <h2 style="color: var(--color-acento-claro); text-align: justify;">
-                Habilidades
-              </h2>
-              <div style="
-                background: var(--color-info-box-bg);
-                color: var(--color-texto-en-info-box);
-                padding: 12px 15px;
-                border-radius: 10px;
-                font-size: 0.9em;
-                line-height: 1.5em;
-                text-align: justify;
-              ">
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                  <i class="fas fa-code" style="
-                    width: 25px;
-                    margin-right: 10px;
-                    color: var(--color-acento-claro);
-                  "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro);">Lenguajes:</strong>
-                    Java, Python, JavaScript, C#, PHP, Dart, TypeScript, C, Perl, R
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                  <i class="fas fa-cogs" style="
-                    width: 25px;
-                    margin-right: 10px;
-                    color: var(--color-acento-claro);
-                  "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro);">Frameworks / Backend:</strong>
-                    Node.js, Express, Nest.js, Flask, JQuery
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                  <i class="fas fa-desktop" style="
-                    width: 25px;
-                    margin-right: 10px;
-                    color: var(--color-acento-claro);
-                  "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro);">Frontend / Web:</strong>
-                    React.js, Angular, Vue, HTML5, CSS, SCSS, JSP, JQuery
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                  <i class="fas fa-database" style="
-                    width: 25px;
-                    margin-right: 10px;
-                    color: var(--color-acento-claro);
-                  "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro);">Bases de Datos:</strong>
-                    SQL Server, MySQL, PostgreSQL, MongoDB, MDB Atlas, DBeaver
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                  <i class="fas fa-tools" style="
-                    width: 25px;
-                    margin-right: 10px;
-                    color: var(--color-acento-claro);
-                  "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro);">DevOps / Versiones:</strong>
-                    Git, GitHub, GitLab, Docker, Azure DevOps, Heroku
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                  <i class="fas fa-mobile-alt" style="
-                    width: 25px;
-                    margin-right: 10px;
-                    color: var(--color-acento-claro);
-                  "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro);">Móvil / Multiplataforma:</strong>
-                    Android Studio, Ionic, Firebase
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                  <i class="fas fa-wrench" style="
-                    width: 25px;
-                    margin-right: 10px;
-                    color: var(--color-acento-claro);
-                  "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro);">Herramientas:</strong>
-                    VS Code, Arduino, Awk, Inkscape, Gimp, Figma
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="right-column">
-            <div class="section">
-              <h3>Perfil Profesional</h3>
-              <div style="margin-top: 10px; line-height: 1.7;">
-                <p style="margin-bottom: 1em;">
-                  Ingeniero en Ciencias de la Computación y Máster en Ingeniería de
-                  Software y Sistemas Informáticos, con experiencia como
-                  desarrollador full stack, integrando apps transaccionales,
-                  soluciones web y automatizaciones institucionales.
-                </p>
-                <p>
-                  Poseo conocimientos sólidos en arquitecturas de nube (Azure y
-                  AWS), CI/CD, contenedores y DevOps. Certificado como Auditor
-                  Interno ISO 9001:2015, con experiencia en banca y finanzas,
-                  responsable, proactivo y apasionado por la programación y la
-                  innovación tecnológica.
-                </p>
-              </div>
-            </div>
-
-            <div class="section">
-              <h3>Formación Académica</h3>
-              <ul class="edu-list" style="margin-top: 10px;">
-                <li class="edu-item">
-                  <i class="fas fa-graduation-cap"></i>
-                  <div class="edu-content">
-                    <h4>
-                      UNIR | Máster en Ingeniería de Software y Sistemas
-                      Informáticos
-                    </h4>
-                    <span>2025</span>
-                  </div>
-                </li>
-                <li class="edu-item">
-                  <i class="fas fa-graduation-cap"></i>
-                  <div class="edu-content">
-                    <h4>
-                      Universidad Politécnica Salesiana | Ingeniería en Ciencias de
-                      la Computación
-                    </h4>
-                    <span>2022</span>
-                  </div>
-                </li>
-                <li class="edu-item">
-                  <i class="fas fa-graduation-cap"></i>
-                  <div class="edu-content">
-                    <h4>
-                      Instituto "Benito Juárez" | Bachiller en Aplicaciones
-                      Informáticas
-                    </h4>
-                    <span>2016</span>
-                  </div>
-                </li>
-                <li class="edu-item">
-                  <i class="fas fa-school"></i>
-                  <div class="edu-content">
-                    <h4>
-                      Escuela "José Miguel Leoro Vásquez" | Primaria
-                    </h4>
-                    <span>2010</span>
-                  </div>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="cv-main-content">
-        <div class="content-grid" id="first-half" style="min-height: 500px; margin-bottom: 80px;">
-          <div class="left-column">
-            <div style="font-size: 0.9em">
-              <h2 style="color: var(--color-acento-claro); text-align: justify">
-                Cursos y Certificaciones
-              </h2>
-              <div style="
-            background: var(--color-info-box-bg);
-            color: var(--color-texto-en-info-box);
-            padding: 12px 15px;
-            border-radius: 10px;
-            font-size: 0.9em;
-            line-height: 1.5em;
-            text-align: justify;
-          ">
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">DevOps en acción:</strong>
-                    EELA Institute & Universidad de los Hemisferios (120h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">El arte de contar historias:</strong>
-                    goodhabitz (6h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Gestión del cambio:</strong>
-                    goodhabitz (8h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Trabajo en equipo:</strong>
-                    goodhabitz (7h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Angular 11:</strong>
-                    Udemy (18h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Git, HTML, Typescript:</strong>
-                    Udemy (3-5h cada uno)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Educación Financiera I & II:</strong>
-                    (5-8h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Impacto Financiero Violencia Mujeres:</strong>
-                    (5h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Riesgos, Administración y SEPS:</strong>
-                    (varios, 2-10h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Finanzas Verdes & Auditorías:</strong>
-                    (2-8h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Microsoft Azure AI:</strong>
-                    - Achievement (32h) / Azure Basics (8h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Seguridad de la Información:</strong>
-                    - Microsoft (80h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">SQL & Power BI:</strong>
-                    - Denarius (8h)
-                  </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; margin-bottom: 6px">
-                  <i class="fas fa-certificate" style="
-                width: 25px;
-                margin-right: 10px;
-                color: var(--color-acento-claro);
-              "></i>
-                  <div>
-                    <strong style="color: var(--color-acento-claro)">Captación y Crédito:</strong>
-                    - 29 de Octubre (2-5h)
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div style="font-size: 0.9em; line-height: 1.8; margin-top: 30px">
-              <h2 style="color: var(--color-acento-claro); text-align: justify">
-                Idiomas
-              </h2>
-              <div style="padding-left: 35px">
-                <div style="margin-bottom: 14px">
-                  <p style="margin: 0 0 4px 0; font-weight: 600">Español (Nativo)</p>
-                  <div style="
-                background: #d0d0d0;
-                border-radius: 5px;
-                height: 12px;
-                overflow: hidden;
-              ">
-                    <div style="width: 100%; height: 100%; background: #3498db"></div>
-                  </div>
-                </div>
-                <div style="margin-bottom: 14px">
-                  <p style="margin: 0 0 4px 0; font-weight: 600">
-                    Inglés (Intermedio)
-                  </p>
-                  <div style="
-                background: #d0d0d0;
-                border-radius: 5px;
-                height: 12px;
-                overflow: hidden;
-              ">
-                    <div style="width: 60%; height: 100%; background: #3498db"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="right-column">
-            <div class="section">
-              <h3>Experiencia Laboral</h3>
-              <ul class="exp-list" style="margin-top: 10px">
-                <li class="exp-item">
-                  <i class="fas fa-code"></i>
-                  <div class="exp-content">
-                    <h4>Analista de Desarrollo | Cooperativa de Ahorro y Crédito 29 de Octubre</h4>
-                    <span>2022 - Actual</span>
-                    <p style="line-height: 1.3;">
-                      Liderazgo en <strong>automatización</strong> con metodologías ágiles. Administro <strong>ambientes
-                        Cloud (Azure)</strong>, repositorios QA y la <strong>comunicación API (SOAP/REST)</strong> con
-                      proveedores.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fas fa-users-cog"></i>
-                  <div class="exp-content">
-                    <h4>Jefe de Desarrollo (E) | Cooperativa de Ahorro y Crédito 29 de Octubre</h4>
-                    <span>2023</span>
-                    <p style="line-height: 1.3;">
-                      Gestioné el equipo de desarrollo, impulsando la <strong>adopción de DevOps</strong> y despliegue
-                      continuo. Implementé <strong>métricas de desempeño</strong> e indicadores de
-                      <strong>costo-beneficio</strong> para evaluar aplicativos.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fas fa-laptop-code"></i>
-                  <div class="exp-content">
-                    <h4>Pasante (Desarrollo) | Cooperativa de Ahorro y Crédito 29 de Octubre</h4>
-                    <span>2021</span>
-                    <p style="line-height: 1.3;">
-                      Diseño y desarrollo de proyectos internos bajo <strong>metodologías ágiles</strong>, mejorando la
-                      gestión de áreas y cumpliendo con estándares de calidad.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fas fa-handshake"></i>
-                  <div class="exp-content">
-                    <h4>Agente de Cobranzas | Abogados externos de CNT</h4>
-                    <span>2020</span>
-                    <p style="line-height: 1.3;">
-                      Gestión de cartera de cobranzas y coactivas. Desarrollo de <strong>habilidades de
-                        comunicación</strong>, negociación y comprensión del proceso legal de deudas.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fas fa-hands-helping"></i>
-                  <div class="exp-content">
-                    <h4>Voluntario | Centro Hospedería Campesina “La Tola”</h4>
-                    <span>2020</span>
-                    <p style="line-height: 1.3;">
-                      Tareas de ayuda humanitaria y organización en zonas vulnerables, demostrando <strong>compromiso
-                        social</strong> y trabajo en equipo.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fas fa-chalkboard-teacher"></i>
-                  <div class="exp-content">
-                    <h4>Capacitador | Fenedif – CONADIS</h4>
-                    <span>2019</span>
-                    <p style="line-height: 1.3;">
-                      Brindé <strong>capacitaciones</strong> en el Servicio de Integración Laboral (SIL) a personas con
-                      discapacidad.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fas fa-desktop"></i>
-                  <div class="exp-content">
-                    <h4>Pasante (Mesa de Ayuda) | Banco Nacional de Fomento</h4>
-                    <span>2015</span>
-                    <p style="line-height: 1.3;">
-                      Soporte técnico de <strong>primer nivel</strong> (software/hardware) y atención a diferentes
-                      departamentos.
-                    </p>
-                  </div>
-                </li>
-
-              </ul>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <div class="cv-main-content">
-        <div class="content-grid" id="second-half" style="min-height: 500px; margin-top: 20px; margin-bottom: 0px;">
-          <div class="left-column">
-            <div style="font-size: 0.9em">
-              <h2 style="color: var(--color-acento-claro); text-align: justify">
-                Referencias Personales
-              </h2>
-              <div style="
-            background: var(--color-info-box-bg);
-            color: var(--color-texto-en-info-box);
-            padding: 12px 15px;
-            border-radius: 10px;
-            font-size: 0.9em;
-            line-height: 1.5em;
-            text-align: justify;
-          ">
-                <p style="margin-bottom: 10px">
-                  <strong style="color: var(--color-acento-claro)">Andrea Nataly Saráuz Rivadeneira</strong><br />
-                  <span style="color: #ccc">Procuradora Judicial</span><br />
-                  <span style="color: var(--color-acento-claro); font-weight: 600">Celular:</span>
-                  +593996296751
-                </p>
-                <p style="margin-bottom: 10px">
-                  <strong style="color: var(--color-acento-claro)">Luz Angelica Pailacho Martinez</strong><br />
-                  <span style="color: #ccc">Gerente Imak Smart</span><br />
-                  <span style="color: var(--color-acento-claro); font-weight: 600">Celular:</span>
-                  +593997667941
-                </p>
-                <p style="margin-bottom: 10px">
-                  <strong style="color: var(--color-acento-claro)">Beatriz Alexandra Zhinin Ruales</strong><br />
-                  <span style="color: #ccc">Subgerente Tecnología Dinners</span><br />
-                  <span style="color: var(--color-acento-claro); font-weight: 600">Celular:</span>
-                  +59399835521
-                </p>
-                <p style="margin-bottom: 0">
-                  <strong style="color: var(--color-acento-claro)">Sabina Gabriela Zhiminaicela Tapia</strong><br />
-                  <span style="color: #ccc">Jefa de Responsabilidad Social</span><br />
-                  <span style="color: var(--color-acento-claro); font-weight: 600">Celular:</span>
-                  +593987692511
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="right-column">
-            <div class="section">
-              <h3>Proyectos Relevantes Realizados</h3>
-              <ul class="exp-list" style="margin-top: 10px">
-                <li class="exp-item">
-                  <i class="fa-solid fa-mobile-screen-button"></i>
-                  <div class="exp-content">
-                    <h4>
-                      Migración Canales Digitales (WEB/APP)
-                      <span>| Cooperativa 29 de Octubre</span>
-                    </h4>
-                    <span>2024</span>
-                    <p style="line-height: 1.3;">
-                      Lideré el desarrollo de la app móvil y web transaccional, logrando mejor <strong>seguridad, escalabilidad y accesibilidad</strong>. Implementación bajo la Ley de Protección de Datos.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fa-solid fa-hand-holding-dollar"></i>
-                  <div class="exp-content">
-                    <h4>
-                      Pago de Corresponsales
-                      <span>| Cooperativa 29 de Octubre</span>
-                    </h4>
-                    <span>2023</span>
-                    <p style="line-height: 1.3;">
-                      Integración del <strong>bus de servicios</strong> con la plataforma Facilito para crear una red de pagos que <strong>amplió la cobertura</strong> y optimizó procesos transaccionales.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fa-solid fa-trophy"></i>
-                  <div class="exp-content">
-                    <h4>Ruleta29 <span>| Cooperativa 29 de Octubre</span></h4>
-                    <span>2023</span>
-                    <p style="line-height: 1.3;">
-                      Desarrollo de app para <strong>automatizar sorteos</strong> con selección aleatoria y generación de reportes, garantizando <strong>transparencia y eficiencia</strong>.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fa-solid fa-cloud-arrow-up"></i>
-                  <div class="exp-content">
-                    <h4>
-                      Migración Bus de Servicios
-                      <span>| Cooperativa 29 de Octubre</span>
-                    </h4>
-                    <span>2023</span>
-                    <p style="line-height: 1.3;">
-                      Diseño y migración del bus de servicios a <strong>Azure</strong> con arquitectura modular y autoescalable, <strong>reduciendo costos</strong> y mejorando la disponibilidad.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fa-solid fa-scale-balanced"></i>
-                  <div class="exp-content">
-                    <h4>
-                      Facturas de Abogados Externos
-                      <span>| Cooperativa 29 de Octubre</span>
-                    </h4>
-                    <span>2022</span>
-                    <p style="line-height: 1.3;">
-                      Creación de portal para registro y control de pagos legales, mejorando la <strong>eficiencia y transparencia</strong> en la gestión jurídica interna.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fa-solid fa-utensils"></i>
-                  <div class="exp-content">
-                    <h4>La Weka <span>| Personal</span></h4>
-                    <span>2021</span>
-                    <p style="line-height: 1.3;">
-                      App cliente-servidor Android para conectar comensales con locales de comida mediante recomendaciones y promociones.
-                    </p>
-                  </div>
-                </li>
-
-                <li class="exp-item">
-                  <i class="fa-solid fa-qrcode"></i>
-                  <div class="exp-content">
-                    <h4>QR Creador <span>| Personal</span></h4>
-                    <span>2025</span>
-                    <p style="line-height: 1.3;">
-                      Aplicación móvil híbrida (QR generar/escanear), publicada en Google Play e integrada con <strong>AdMob para monetización</strong>.
-                    </p>
-                  </div>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-  <script src="./../cv/script.js"></script>
+  <main class="cv" lang="es">
+    <header>
+      <h1>Julio César Saráuz Rivadeneira</h1>
+      <p class="headline">Ingeniero Senior Backend y Cloud | APIs, Automatización y Sistemas de IA</p>
+      <p class="sub">Contratista remoto (UTC-5) · Disponible para contratos B2B · ES/EN</p>
+      <p class="contact">Quito, Ecuador (UTC-5) · <a href="mailto:juliosarauz1i@gmail.com">juliosarauz1i@gmail.com</a> · <a href="tel:+593961824593">+593 961824593</a> · <a href="https://www.linkedin.com/in/JulioSarauz">linkedin.com/in/JulioSarauz</a> · <a href="https://github.com/JulioSarauz">github.com/JulioSarauz</a></p>
+    </header>
+    <section>
+      <h2>Perfil</h2>
+      <p>Ingeniero de software con máster en Ingeniería de Software y más de 4 años construyendo sistemas backend empresariales, APIs transaccionales, infraestructura cloud y automatización con IA/RAG en los sectores automotriz, financiero y de investigación clínica. Experiencia llevando sistemas a producción para organizaciones de Ecuador y España con Python, Node.js/NestJS, PostgreSQL/Oracle, Docker y Azure/AWS.</p>
+    </section>
+    <section>
+      <h2>Habilidades técnicas</h2>
+      <p class="skill"><strong>Backend y APIs:</strong> Python (FastAPI, Flask), Node.js (NestJS, Express), C# (.NET), APIs REST/SOAP, Microservicios, RabbitMQ, OAuth2/Keycloak</p>
+      <p class="skill"><strong>IA y automatización:</strong> Pipelines RAG, ChromaDB, Ollama (LLM locales), APIs de OpenAI, Gemini y Claude, RPA (UiPath)</p>
+      <p class="skill"><strong>Bases de datos:</strong> PostgreSQL, Oracle (PL/SQL), SQL Server, MySQL, MongoDB, DynamoDB</p>
+      <p class="skill"><strong>Cloud y DevOps:</strong> Microsoft Azure, AWS (Lambda, Secrets Manager), Docker/Podman, Nginx, CI/CD (GitHub Actions, TeamCity, Azure DevOps), Grafana, Prometheus, Loki, Git</p>
+      <p class="skill"><strong>Frontend y móvil:</strong> TypeScript, Angular (v17/v19), React, Flutter, Ionic</p>
+    </section>
+    <section>
+      <h2>Experiencia</h2>
+      <article>
+        <div class="row"><h3>Ingeniero de Software / Desarrollador de Sistemas</h3> <span class="date">Ene 2026 – Actualidad</span></div>
+        <p class="org">Toyota del Ecuador (TDE) · Quito, Ecuador</p>
+        <ul>
+          <li>Construí ToyotAI, el asistente interno de IA, con Python/Flask, React y RAG en ChromaDB, unificando OpenAI, Gemini, Claude y modelos locales en un solo acceso; llegó a 13 de 17 departamentos en dos meses.</li>
+          <li>Desplegué un clasificador de sensibilidad de documentos con FastAPI, Ollama y Podman; elevé la generación del LLM local de 1,5 a cerca de 23 tokens/s en servidores sin GPU ajustando la inferencia.</li>
+          <li>Puse en producción APIs en Python que conectan datos de Oracle con plataformas de Toyota LATAM para sincronización diaria de vehículos y productos y suscripciones de auto conectado, con OAuth2/Keycloak.</li>
+          <li>Reduje una exportación de garantías en AWS Lambda de hasta 112 s a menos de 5 s para más de 7.200 registros, cambiando consultas en serie por lecturas paralelas y por lotes en DynamoDB.</li>
+          <li>Entregué módulos centrales de TEMS (repuestos, ventas y posventa) y BackOffice en Flask, React y Oracle, con integraciones a JD Edwards, ciclo de vida de empleados por roles y un portal de capacitación para cerca de 300 usuarios de 23 agencias.</li>
+          <li>Migré más de 15 pipelines de CI/CD a una nueva plataforma TeamCity y centralicé métricas y logs de desarrollo, staging y producción en Grafana, Prometheus y Loki.</li>
+          <li>Lideré la entrega técnica de la modernización de Tracking desde iOS/Angular 12/Node.js hacia Flutter, React y Python/Flask, coordinando al proveedor móvil hasta la versión 1.0.1 en App Store.</li>
+          <li>Diseñé un API gateway y un proxy de vistas Oracle con NestJS, Eureka y RabbitMQ para desacoplar servicios de datos heredados.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="row"><h3>Ingeniero Backend e Infraestructura independiente (contratista B2B)</h3> <span class="date">Dic 2025 – Actualidad</span></div>
+        <p class="org">QUALIGRAFO, S.L. (Instituto Mimesis) · Valladolid, España (remoto)</p>
+        <ul>
+          <li>Desarrollé servicios backend, contratos OpenAPI e infraestructura de despliegue para la plataforma Mimesis de investigación clínica y cualitativa con NestJS, Angular y PostgreSQL.</li>
+          <li>Desplegué los ambientes frontend y backend en Azure App Service con Docker y Azure Database for PostgreSQL Flexible Server.</li>
+          <li>Configuré flujos SSH, trabajos por lotes en Slurm y transferencia de datos para la integración HPC con el supercomputador Caléndula de SCAYLE.</li>
+          <li>Coordiné entregas de forma asíncrona (UTC-5/CET) con equipos de investigación y frontend en Europa.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="row"><h3>Analista de Desarrollo de Software y Jefe de Desarrollo encargado</h3> <span class="date">2022 – Dic 2025</span></div>
+        <p class="org">Cooperativa de Ahorro y Crédito 29 de Octubre Ltda. · Quito, Ecuador</p>
+        <ul>
+          <li>Diseñé y migré el bus de servicios institucional de un monolito a una arquitectura modular y autoescalable en Azure, mejorando la disponibilidad y optimizando costos.</li>
+          <li>Lideré la migración de los canales transaccionales web y móvil en cumplimiento de la Ley de Protección de Datos de Ecuador.</li>
+          <li>Integré redes de pago SOAP/REST, incluida la red de corresponsales Facilito, y la pasarela Deuna en C# (.NET) con firma RSA y OAuth.</li>
+          <li>Dirigí el equipo de desarrollo como jefe encargado (2023), incorporando CI/CD, métricas de entrega y evaluaciones de costo-beneficio.</li>
+        </ul>
+      </article>
+    </section>
+    <section>
+      <h2>Proyecto destacado</h2>
+      <article>
+        <div class="row"><h3>QR Creador (Google Play)</h3> <span class="date">Oct 2025</span></div>
+        <p>Publiqué un generador y lector de códigos QR compatible con Android 15, hecho con Ionic y Angular y monetizado con AdMob.</p>
+      </article>
+    </section>
+    <section>
+      <h2>Educación</h2>
+      <div class="row"><p><strong>Máster en Ingeniería de Software y Sistemas Informáticos</strong>, Universidad Internacional de La Rioja (UNIR)</p> <span class="date">2025</span></div>
+      <div class="row"><p><strong>Ingeniería en Ciencias de la Computación</strong>, Universidad Politécnica Salesiana</p> <span class="date">2022</span></div>
+    </section>
+    <section>
+      <h2>Certificaciones</h2>
+      <p>DevOps en Acción (120h), EELA Institute y Universidad de los Hemisferios · Seguridad de la Información (80h), Microsoft · Microsoft Azure AI (Achievement 32h / Basics 8h) · Auditor Interno ISO 9001:2015</p>
+    </section>
+    <section>
+      <h2>Idiomas</h2>
+      <p>Español (nativo) · Inglés (intermedio, lectura y escritura técnica profesional)</p>
+    </section>
+    <aside class="cta">
+      <h2>Trabajemos juntos</h2>
+      <p>Disponible para contratos remotos B2B, planes mensuales y alianzas técnicas.</p>
+      <ul>
+        <li>Arquitectura backend</li>
+        <li>Integración de APIs</li>
+        <li>Cloud / DevOps</li>
+        <li>Automatización con IA / RAG</li>
+      </ul>
+      <p class="note">UTC-5: coincidencia total con EST/CST de EE. UU. y por la mañana con España/UE. Facturación internacional por exportación de servicios (IVA 0 % cuando aplica).</p>
+      <p class="actions"><a class="btn primary" href="mailto:juliosarauz1i@gmail.com">Escríbeme</a> <a class="btn" href="https://www.linkedin.com/in/JulioSarauz">Conectar en LinkedIn</a></p>
+    </aside>
+  </main>
 </body>
 
 </html>
